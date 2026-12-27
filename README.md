@@ -16,5 +16,5 @@ Flutter апликација за прегледување категории н
 ### Пребарување на јадење во категорија (Seafood)
 ![Search Specific Food](screenshots/04-search-meals-in-category.jpg)
 
-### Детали и рандом рецепт
+### Детали за случаен рецепт
 ![Random Recipe](screenshots/05-meal-detail-random.jpg)
